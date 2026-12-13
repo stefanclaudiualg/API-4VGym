@@ -1,0 +1,31 @@
+:host {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.contenedor-actividades {
+  flex: 1;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 50px;
+  padding: 28px 36px;
+  min-height: 100%;
+  background-color: #f7f7f7;
+}
+
+.columna-calendario {
+  padding-top: 2px;
+  flex-shrink: 0;
+}
+
+.columna-horario {
+  flex: 1;
+  max-width: 610px;
+}
+
+.lista-franjas {
+  display: flex;
+  flex-direction: column;
+}

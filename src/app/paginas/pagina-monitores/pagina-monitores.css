@@ -1,0 +1,140 @@
+:host {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.contenedor-monitores {
+  flex: 1;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 26px 24px 18px;
+  min-height: 100%;
+  background-color: #ffffff;
+}
+
+.fila-busqueda {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.caja-busqueda {
+  width: 530px;
+  max-width: 85%;
+  height: 44px;
+  background-color: #d9d9d9;
+  border: 1px solid #cc5757;
+  border-radius: 7px;
+  box-shadow: 0 3px 4px rgba(0, 0, 0, 0.2);
+  display: flex;
+  align-items: center;
+  padding: 0 14px;
+  gap: 12px;
+}
+
+.icono-busqueda {
+  height: 20px;
+  width: 20px;
+  object-fit: contain;
+}
+
+.entrada-busqueda {
+  flex: 1;
+  height: 100%;
+  border: none;
+  background: transparent;
+  font-size: 16px;
+  color: #000000;
+  outline: none;
+}
+
+.aviso-error {
+  margin-top: 14px;
+  background-color: #fdecea;
+  border: 1px solid #cc5757;
+  color: #a63434;
+  padding: 8px 16px;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  font-size: 14px;
+}
+
+.cerrar-error {
+  background: transparent;
+  border: none;
+  color: #a63434;
+  font-weight: 700;
+  font-size: 15px;
+}
+
+.fila-agregar {
+  width: 100%;
+  max-width: 920px;
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 6px;
+  margin-bottom: 8px;
+}
+
+.boton-agregar-monitor {
+  background: transparent;
+  border: none;
+  width: 68px;
+  height: 68px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.svg-mas-grande {
+  width: 66px;
+  height: 66px;
+}
+
+.fila-carrusel {
+  width: 100%;
+  max-width: 920px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.flecha-carrusel {
+  background: transparent;
+  border: none;
+  padding: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.flecha-carrusel:disabled {
+  opacity: 0.35;
+  cursor: default;
+}
+
+.icono-flecha {
+  height: 32px;
+  width: auto;
+}
+
+.contenedor-tarjetas {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 24px;
+  min-height: 220px;
+}
+
+.texto-vacio {
+  font-size: 18px;
+  color: #666666;
+}

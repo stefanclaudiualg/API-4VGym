@@ -1,0 +1,57 @@
+<div class="fila-franja">
+  <div class="columna-hora">
+    <span>{{ franja.horaInicio }}</span>
+    <span>{{ franja.horaFin }}</span>
+  </div>
+
+  <div *ngIf="!franja.actividad" class="tarjeta-libre">
+    <span class="texto-libre">LIBRE</span>
+    <button type="button" class="boton-agregar" (click)="agregar.emit(franja)" title="Nueva actividad">
+      <svg viewBox="0 0 24 24" class="svg-mas">
+        <path d="M12 4v16M4 12h16" stroke="#cc5757" stroke-width="3.2" stroke-linecap="round" />
+      </svg>
+    </button>
+  </div>
+
+  <div *ngIf="franja.actividad" class="tarjeta-ocupada">
+    <div class="lista-monitores">
+      <div *ngFor="let monitor of franja.actividad.monitors" class="elemento-monitor">
+        <svg class="avatar-monitor" viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="12" cy="7.5" r="4.2" />
+          <path
+            d="M4 20.5c0-4.2 3.6-7 8-7s8 2.8 8 7c0 .8-.6 1.5-1.5 1.5h-13c-.9 0-1.5-.7-1.5-1.5z"
+          />
+        </svg>
+        <span class="nombre-monitor">{{ monitor.name }}</span>
+      </div>
+    </div>
+
+    <div class="actividad-derecha">
+      <img
+        [src]="obtenerIconoActividad(franja.actividad.activity_type.name)"
+        [alt]="franja.actividad.activity_type.name"
+        [title]="franja.actividad.activity_type.name"
+        class="icono-actividad"
+      />
+
+      <div class="columna-acciones">
+        <button
+          type="button"
+          class="boton-icono"
+          (click)="eliminar.emit(franja.actividad)"
+          title="Eliminar actividad"
+        >
+          <img src="iconos/papelera.png" alt="Eliminar" class="icono-accion" />
+        </button>
+        <button
+          type="button"
+          class="boton-icono"
+          (click)="editar.emit(franja)"
+          title="Editar actividad"
+        >
+          <img src="iconos/editar.png" alt="Editar" class="icono-accion" />
+        </button>
+      </div>
+    </div>
+  </div>
+</div>

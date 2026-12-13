@@ -1,0 +1,39 @@
+<div class="contenedor-actividades">
+  <aside class="columna-calendario">
+    <app-calendario
+      [fechaSeleccionada]="fechaSeleccionada"
+      (fechaConfirmada)="alSeleccionarFecha($event)"
+    >
+    </app-calendario>
+  </aside>
+
+  <section class="columna-horario">
+    <app-selector-fecha
+      [fecha]="fechaSeleccionada"
+      (diaAnterior)="alDiaAnterior()"
+      (diaSiguiente)="alDiaSiguiente()"
+    >
+    </app-selector-fecha>
+
+    <div class="lista-franjas">
+      <app-tarjeta-actividad
+        *ngFor="let franja of franjas"
+        [franja]="franja"
+        (agregar)="abrirModal($event)"
+        (editar)="abrirModal($event)"
+        (eliminar)="alEliminarActividad($event)"
+      >
+      </app-tarjeta-actividad>
+    </div>
+  </section>
+</div>
+
+<app-modal-actividad
+  *ngIf="mostrarModal && franjaSeleccionada"
+  [franja]="franjaSeleccionada"
+  [tiposActividad]="tiposActividad"
+  [monitores]="monitores"
+  (guardar)="alGuardarActividad($event)"
+  (cancelar)="cerrarModal()"
+>
+</app-modal-actividad>

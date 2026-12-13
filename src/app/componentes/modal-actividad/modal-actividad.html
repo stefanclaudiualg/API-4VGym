@@ -1,0 +1,51 @@
+<div class="fondo-modal">
+  <div class="caja-modal">
+    <div class="contenido-modal">
+      <div class="contenedor-select select-tipo">
+        <select
+          class="select-gris"
+          [(ngModel)]="idTipoSeleccionado"
+          (ngModelChange)="alCambiarTipo()"
+        >
+          <option [ngValue]="0">Tipo Actividad</option>
+          <option *ngFor="let tipo of tiposActividad" [ngValue]="tipo.id">
+            {{ tipo.name }}
+          </option>
+        </select>
+        <svg class="icono-flecha-select" viewBox="0 0 16 24" aria-hidden="true">
+          <path d="M4 9l4-4 4 4" fill="none" stroke="#cc5757" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+          <path d="M4 15l4 4 4-4" fill="none" stroke="#cc5757" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
+      </div>
+
+      <div class="grupo-monitores">
+        <div
+          *ngFor="let idMonitor of idsMonitoresSeleccionados; let i = index; trackBy: rastrearPorIndice"
+          class="contenedor-select"
+        >
+          <select
+            class="select-gris"
+            [ngModel]="idsMonitoresSeleccionados[i]"
+            (ngModelChange)="alCambiarMonitor(i, $event)"
+          >
+            <option [ngValue]="0">Monitor {{ i + 1 }}</option>
+            <option *ngFor="let monitor of monitores" [ngValue]="monitor.id">
+              {{ monitor.name }}
+            </option>
+          </select>
+          <svg class="icono-flecha-select" viewBox="0 0 16 24" aria-hidden="true">
+            <path d="M4 9l4-4 4 4" fill="none" stroke="#cc5757" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M4 15l4 4 4-4" fill="none" stroke="#cc5757" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </div>
+      </div>
+
+      <p *ngIf="mensajeError" class="texto-error">{{ mensajeError }}</p>
+
+      <div class="botones-modal">
+        <button type="button" class="boton-rojo" (click)="alAceptar()">ACEPTAR</button>
+        <button type="button" class="boton-rojo" (click)="cancelar.emit()">CANCELAR</button>
+      </div>
+    </div>
+  </div>
+</div>

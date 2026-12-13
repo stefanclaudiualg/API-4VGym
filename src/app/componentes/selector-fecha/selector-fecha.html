@@ -1,0 +1,9 @@
+<div class="selector-fecha">
+  <button type="button" class="boton-flecha" (click)="diaAnterior.emit()">
+    <img src="iconos/flecha-izquierda.png" alt="Día anterior" class="icono-flecha" />
+  </button>
+  <span class="texto-fecha">{{ fechaFormateada }}</span>
+  <button type="button" class="boton-flecha" (click)="diaSiguiente.emit()">
+    <img src="iconos/flecha-derecha.png" alt="Día siguiente" class="icono-flecha" />
+  </button>
+</div>

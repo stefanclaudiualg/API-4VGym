@@ -1,0 +1,50 @@
+.pie {
+  display: flex;
+  width: 100%;
+  height: 88px;
+  background-color: #ffffff;
+  border-top: 1px solid #eeeeee;
+}
+
+.pestana {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 32px;
+  text-decoration: none;
+  color: #666666;
+  font-family: 'Roboto Mono', monospace;
+  font-size: 28px;
+  font-weight: 400;
+  letter-spacing: 2px;
+  border-top: 6px solid transparent;
+  transition: color 0.15s;
+}
+
+.icono-pestana {
+  height: 50px;
+  width: 50px;
+  object-fit: contain;
+}
+
+.icono-calendario {
+  filter: grayscale(100%) brightness(0.75);
+}
+
+.icono-usuario {
+  fill: #666666;
+}
+
+.pestana.activa {
+  color: #cc5757;
+  border-top-color: #cc5757;
+}
+
+.pestana.activa .icono-calendario {
+  filter: none;
+}
+
+.pestana.activa .icono-usuario {
+  fill: #cc5757;
+}

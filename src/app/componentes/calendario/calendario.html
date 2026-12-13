@@ -1,0 +1,29 @@
+<div class="tarjeta-calendario">
+  <div class="cabecera-calendario">
+    <button type="button" class="boton-nav" (click)="mesAnterior()">←</button>
+    <span class="etiqueta-mes">{{ nombresMeses[mesVista] }} {{ anioVista }}</span>
+    <button type="button" class="boton-nav" (click)="mesSiguiente()">→</button>
+  </div>
+
+  <div class="dias-semana">
+    <span *ngFor="let d of diasSemana" class="dia-semana">{{ d }}</span>
+  </div>
+
+  <div class="cuadricula-dias">
+    <button
+      type="button"
+      *ngFor="let d of dias"
+      class="celda-dia"
+      [class.otro-mes]="!d.mesActual"
+      [class.seleccionado]="estaSeleccionado(d)"
+      (click)="seleccionarDia(d)"
+    >
+      {{ d.dia }}
+    </button>
+  </div>
+
+  <div class="acciones-calendario">
+    <button type="button" class="boton-cancelar" (click)="alCancelar()">Cancelar</button>
+    <button type="button" class="boton-aplicar" (click)="alAplicar()">Aplicar</button>
+  </div>
+</div>

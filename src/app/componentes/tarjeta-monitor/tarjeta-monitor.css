@@ -1,0 +1,63 @@
+.tarjeta-monitor {
+  position: relative;
+  width: 225px;
+  height: 220px;
+  background-color: #d9d9d9;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 24px 12px 14px;
+}
+
+.boton-icono {
+  position: absolute;
+  top: 16px;
+  background: transparent;
+  border: none;
+  padding: 2px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.boton-eliminar {
+  left: 16px;
+}
+
+.boton-editar {
+  right: 16px;
+}
+
+.icono-accion {
+  height: 22px;
+  width: auto;
+}
+
+.avatar-monitor {
+  width: 82px;
+  height: 82px;
+  fill: #cc5757;
+  margin-bottom: 12px;
+}
+
+.nombre-monitor {
+  font-size: 15px;
+  color: #000000;
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+.correo-monitor {
+  font-size: 13px;
+  color: #000000;
+  margin-bottom: 10px;
+  text-align: center;
+  word-break: break-all;
+}
+
+.telefono-monitor {
+  font-size: 14px;
+  color: #000000;
+  text-align: center;
+}

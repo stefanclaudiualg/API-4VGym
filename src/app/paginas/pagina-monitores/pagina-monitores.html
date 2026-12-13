@@ -1,0 +1,72 @@
+<div class="contenedor-monitores">
+  <div class="fila-busqueda">
+    <div class="caja-busqueda">
+      <img src="iconos/buscar.png" alt="Buscar" class="icono-busqueda" />
+      <input
+        type="text"
+        class="entrada-busqueda"
+        [(ngModel)]="textoBusqueda"
+        (ngModelChange)="alCambiarBusqueda()"
+        aria-label="Buscar monitor por nombre"
+      />
+    </div>
+  </div>
+
+  <div *ngIf="mensajeError" class="aviso-error">
+    <span>{{ mensajeError }}</span>
+    <button type="button" class="cerrar-error" (click)="mensajeError = ''">x</button>
+  </div>
+
+  <div class="fila-agregar">
+    <button
+      type="button"
+      class="boton-agregar-monitor"
+      (click)="abrirModalCrear()"
+      title="Nuevo monitor"
+    >
+      <svg viewBox="0 0 24 24" class="svg-mas-grande">
+        <path d="M12 3v18M3 12h18" stroke="#cc5757" stroke-width="2.6" stroke-linecap="round" />
+      </svg>
+    </button>
+  </div>
+
+  <div class="fila-carrusel">
+    <button
+      type="button"
+      class="flecha-carrusel"
+      [disabled]="indiceCarrusel === 0"
+      (click)="diapositivaAnterior()"
+    >
+      <img src="iconos/flecha-izquierda.png" alt="Anterior" class="icono-flecha" />
+    </button>
+
+    <div class="contenedor-tarjetas">
+      <app-tarjeta-monitor
+        *ngFor="let monitor of monitoresVisibles"
+        [monitor]="monitor"
+        (editar)="abrirModalEditar($event)"
+        (eliminar)="alEliminarMonitor($event)"
+      >
+      </app-tarjeta-monitor>
+
+      <p *ngIf="monitoresVisibles.length === 0" class="texto-vacio">No hay monitores</p>
+    </div>
+
+    <button
+      type="button"
+      class="flecha-carrusel"
+      [disabled]="indiceCarrusel + 3 >= monitoresFiltrados.length"
+      (click)="diapositivaSiguiente()"
+    >
+      <img src="iconos/flecha-derecha.png" alt="Siguiente" class="icono-flecha" />
+    </button>
+  </div>
+</div>
+
+<app-modal-monitor
+  *ngIf="mostrarModal"
+  [monitor]="monitorEnEdicion"
+  (guardar)="alGuardarMonitor($event)"
+  (cancelar)="cerrarModal()"
+>
+</app-modal-monitor>

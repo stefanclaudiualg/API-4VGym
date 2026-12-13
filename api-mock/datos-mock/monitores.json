@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1,
+    "name": "Miguel Goyena",
+    "email": "miguel_goyena@cuatrovientos.org",
+    "phone": "643231413",
+    "photo": ""
+  },
+  {
+    "id": 2,
+    "name": "Lurdes Dominguez",
+    "email": "ldominguez@gmail.com",
+    "phone": "643231413",
+    "photo": ""
+  },
+  {
+    "id": 3,
+    "name": "Joaquin Rodriguez",
+    "email": "jrodri@hotmail.es",
+    "phone": "643231413",
+    "photo": ""
+  },
+  {
+    "id": 4,
+    "name": "Lucia Rodriguez",
+    "email": "lrodriguez@gmail.com",
+    "phone": "643231413",
+    "photo": ""
+  }
+]

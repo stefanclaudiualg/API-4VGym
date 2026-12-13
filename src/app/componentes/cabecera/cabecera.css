@@ -1,0 +1,25 @@
+.cabecera {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 105px;
+  width: 100%;
+  background-color: #d9d9d9;
+}
+
+.logo {
+  position: absolute;
+  left: 42px;
+  height: 78px;
+  width: auto;
+  object-fit: contain;
+}
+
+.titulo {
+  font-family: 'Roboto Mono', monospace;
+  font-size: 52px;
+  font-weight: 400;
+  color: #cc5757;
+  letter-spacing: 3px;
+}

@@ -1,0 +1,30 @@
+.selector-fecha {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 36px;
+  margin-bottom: 22px;
+}
+
+.boton-flecha {
+  background: transparent;
+  border: none;
+  padding: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.icono-flecha {
+  height: 30px;
+  width: auto;
+}
+
+.texto-fecha {
+  font-family: 'Roboto Mono', monospace;
+  font-size: 30px;
+  font-weight: 400;
+  color: #555555;
+  min-width: 330px;
+  text-align: center;
+}

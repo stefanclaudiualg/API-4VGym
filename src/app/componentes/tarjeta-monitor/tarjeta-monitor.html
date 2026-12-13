@@ -1,0 +1,30 @@
+<div class="tarjeta-monitor">
+  <button
+    type="button"
+    class="boton-icono boton-eliminar"
+    (click)="eliminar.emit(monitor)"
+    title="Eliminar monitor"
+  >
+    <img src="iconos/papelera.png" alt="Eliminar" class="icono-accion" />
+  </button>
+
+  <button
+    type="button"
+    class="boton-icono boton-editar"
+    (click)="editar.emit(monitor)"
+    title="Editar monitor"
+  >
+    <img src="iconos/editar.png" alt="Editar" class="icono-accion" />
+  </button>
+
+  <svg class="avatar-monitor" viewBox="0 0 24 24" aria-hidden="true">
+    <circle cx="12" cy="7.5" r="4.2" />
+    <path
+      d="M4 20.5c0-4.2 3.6-7 8-7s8 2.8 8 7c0 .8-.6 1.5-1.5 1.5h-13c-.9 0-1.5-.7-1.5-1.5z"
+    />
+  </svg>
+
+  <p class="nombre-monitor">{{ monitor.name }}</p>
+  <p class="correo-monitor">{{ monitor.email }}</p>
+  <p class="telefono-monitor">{{ monitor.phone }}</p>
+</div>
